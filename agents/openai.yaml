@@ -1,0 +1,4 @@
+interface:
+  display_name: "ESP32 CareSense Fix and Flash"
+  short_description: "Repair runtime node-ID bugs and reflash safely."
+  default_prompt: "Use $esp32-caresense-fix-and-flash-skill to patch CareSense ESP32 runtime node_id bugs, rebuild firmware, flash a board, and verify serial output."
